@@ -1,0 +1,17 @@
+# Versões FIXAS de propósito: a prioridade nº 1 é consistência (mesma entrada = mesma saída).
+# O modelo data/clf.joblib foi salvo com scikit-learn 1.9.1. Só troque uma versão depois de
+# medir em todas as plantas conhecidas.
+numpy==2.5.5
+scipy==1.18.1
+opencv-python-headless==5.1.0.95
+pillow==13.0.0
+pymupdf==2.2
+pdfplumber==0.11.11
+scikit-learn==1.9.1
+joblib==1.6.0
+pyinstaller==6.22.3
+# dependências indiretas que influenciam leitura de texto/PDF, o classificador ou o .exe
+pdfminer.six==20260107
+pypdfium2==5.15.2
+threadpoolctl==3.8.0
+pyinstaller-hooks-contrib==2026.10
